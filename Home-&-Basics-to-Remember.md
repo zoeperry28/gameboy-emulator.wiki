@@ -1,4 +1,4 @@
-## Welcome to the GameBoy Emulator wiki!
+## GameBoy Emulator wiki!
 
 I have written this emulator using the following documentation:
 http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
